@@ -35,25 +35,24 @@ body {
 }
 
 .title {
-    font-size: 48px;
-    font-weight: 700;
-    color: white;
+    font-size: 42px;
+    font-weight: 600;
+    color: #ffffff;
     line-height: 1.2;
     margin-bottom: 20px;
 }
 
 .subtitle {
-    font-size: 18px;
-    color: rgba(255, 255, 255, 0.9);
+    font-size: 16px;
+    color: rgba(255, 255, 255, 0.8);
     line-height: 1.6;
 }
 
 .form-container {
-    background: rgba(255, 255, 255, 0.1);
-    backdrop-filter: blur(20px);
-    border-radius: 24px;
-    padding: 40px;
-    box-shadow: 0px 30px 100px 0px rgba(17, 23, 41, 0.15);
+    background: rgba(255, 255, 255, 0.15);
+    border-radius: 16px;
+    padding: 50px;
+    box-shadow: 0px 20px 80px rgba(0, 0, 0, 0.2);
     border: 1px solid rgba(255, 255, 255, 0.2);
 }
 
@@ -85,9 +84,9 @@ body {
 .form-textarea {
     width: 100%;
     padding: 16px 20px;
-    border: none;
+    border: 1px solid rgba(255, 255, 255, 0.3);
     border-radius: 12px;
-    background: rgba(255, 255, 255, 0.9);
+    background: rgba(255, 255, 255, 0.85);
     font-size: 16px;
     color: #111729;
     transition: all 0.3s ease;
@@ -98,7 +97,7 @@ body {
 .form-textarea:focus {
     outline: none;
     background: white;
-    box-shadow: 0 0 0 3px rgba(255, 255, 255, 0.3);
+    border-color: #6a0fb0;
 }
 
 .form-input::placeholder,
@@ -123,22 +122,22 @@ body {
 
 .submit-btn {
     width: 100%;
-    background: rgba(255, 255, 255, 0.9);
-    color: #667eea;
-    border: none;
-    padding: 18px 32px;
-    border-radius: 12px;
-    font-size: 16px;
+    background: white; /* Pure white background */
+    color: #6a0fb0; /* Text color matching the design */
+    border: 2px solid #6a0fb0; /* Border matching the design */
+    padding: 12px 24px;
+    border-radius: 8px;
+    font-size: 18px;
     font-weight: 600;
     cursor: pointer;
-    transition: all 0.3s ease;
+    transition: transform 0.3s ease, background-color 0.3s ease;
     margin-top: 20px;
 }
 
 .submit-btn:hover {
-    background: white;
-    transform: translateY(-2px);
-    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    background: #6a0fb0; /* Background color on hover */
+    color: white; /* Text color on hover */
+    transform: scale(1.05); /* Slight zoom effect */
 }
 
 .submit-btn:active {
